@@ -22,7 +22,8 @@
 <text x="42" y="54.0" text-anchor="end" fill="#666666">100%</text>
 <line x1="50.0" y1="370.0" x2="370.0" y2="50.0" stroke="#bbbbbb" stroke-dasharray="4 4"/>
 <rect x="50" y="50" width="320" height="320" fill="none" stroke="#333333"/>
-<text x="210.0" y="210.0" text-anchor="middle" fill="#999999">нет разрешённых прогнозов</text>
+<polyline points="226.0,50.0" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="226.0" cy="50.0" r="3.6" fill="#1f6feb"/>
 <text x="210.0" y="410" text-anchor="middle" fill="#333333">сказанная вероятность</text>
 <text x="14" y="210.0" text-anchor="middle" fill="#333333" transform="rotate(-90 14 210.0)">доля сбывшихся</text>
 <text x="210.0" y="26" text-anchor="middle" fill="#111111" font-size="13">Кривая калибровки</text>
