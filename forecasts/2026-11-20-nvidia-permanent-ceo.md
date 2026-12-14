@@ -5,11 +5,11 @@ deadline: 2027-03-31
 probability: 55
 category: companies
 created: 2026-11-20
-status: open
-resolution: null
-resolved_at: null
-source: "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-mirror: null
+status: resolved
+resolution: yes
+resolved_at: 2026-12-14
+source: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+mirror: "https://web.archive.org/web/20261212033712/https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
 ---
 
 ## Что именно считается «да»
@@ -41,3 +41,13 @@ mirror: null
 ## Резолюция
 
 _Заполняется после 31.03.2027. Исходный текст выше не правится никогда._
+
+**Итог: да (событие 23.11.2026, записано 14.12.2026).**
+
+22.11.2026 совет директоров Nvidia единогласно восстановил Дженсена Хуанга президентом, CEO и членом совета, с немедленным вступлением в силу; 23.11 компания подала об этом форму 8-K (пункт 5.02) и выпустила пресс-релиз. Колетт Кресс вернулась к роли CFO. Слов interim или acting в назначении нет, значит по критерию выше это объявление постоянного CEO. Критерий не исключал возврат прежнего CEO, поэтому засчитываю «да».
+
+Честно о том, как это вышло: событие случилось через три дня после прогноза, и я пропустил его на сверках 27.11 и 04.12, а в посте от 05.12 написал, что Кресс всё ещё временный CEO. Это была ошибка сверки, а не прогноза; исправление опубликовано в канале.
+
+Источники: 8-K в SEC EDGAR (accession 0001045810-26-000090), пресс-релиз Nvidia (снимок Wayback в поле `mirror`). SEC не даёт Wayback сохранить страницу (HTTP 520), локальная копия 8-K хранится у автора, sha256 начинается с 8ef5ac93b68da6ac.
+
+Изначальный `source` прогноза (8-K об уходе Хуанга от 12.11.2026): https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm
